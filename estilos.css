@@ -1,0 +1,58 @@
+/* he deninido el estilo en un archivo externo para que sea más fácil de mantener y reutilizar en otras páginas */
+
+h1 {
+    font-family: "Pacifico", cursive;
+    font-size: 50px;
+    color: #D2691E;
+    text-align: center;
+}
+h2 {
+    font-family: "Caveat", cursive;
+    font-size: 30px;
+    color: #00008B;
+}
+h3 {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: #008B8B;
+}
+p, li {
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 1.2em;
+}
+
+a:visited {
+    color:gray;
+}
+
+a:hover {
+    color: red;
+    font-weight: bold;
+}
+
+a:active {
+    color:green;
+}
+
+table {
+    width: 33%;
+    
+    /* he aplicado un min-width para que la tabla no se reduzca demasiado en pantallas pequeñas */
+    min-width: 400px;
+    
+    margin: auto;
+    background-color: antiquewhite;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid brown;
+    font-size: 1.2em;
+    height: 1.5em;
+}
+body {
+    background-image: url("fondo.jpg");
+    background-size: cover;
+    /* he agregado la propiedad background-attachment para que la imagen de fondo se mantenga fija al hacer scroll */
+    background-attachment:fixed;
+}
